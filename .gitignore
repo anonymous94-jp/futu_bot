@@ -1,0 +1,6 @@
+# Python
+.venv/
+data/
+tests/
+.env
+.env.example
